@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "fixtures": {
     "Amhaze Stadium 2X IP": {
       "unrival_id": null,
@@ -799,10 +799,10 @@
       "aliases": [
         "MAVERICKFORCEXPROFILE"
       ],
-      "firmware_version": "V1.251211",
-      "released_at": "2026-04-15T16:37:17Z",
-      "release_notes": "1. When fixture is in DMX mode, universe on front page will show the last set universe. \r\n\r\n2. Increase CMY speed based on MAVERICKSTORM1FLEX",
-      "firmware_url": "https://github.com/Chauvet-Pro/MAVERICKFORCEXPROFILE/raw/V1.251211/firmware/V1.251211.zip"
+      "firmware_version": "V1.260508",
+      "released_at": "2026-12-02T15:33:23Z",
+      "release_notes": "Changed master IC chip in fixtures with new software.\u00a0 Please note: this version of software can ONLY be loaded by UPLOAD 08 and NOT by USB.\u00a0 USB method is still in development.",
+      "firmware_url": "https://github.com/Chauvet-Pro/MAVERICKFORCEXPROFILE/raw/V1.260508/firmware/V1.260508.zip"
     },
     "Maverick Force X Spot": {
       "unrival_id": null,
