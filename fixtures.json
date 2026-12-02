@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "fixtures": {
     "Amhaze Stadium 2X IP": {
       "unrival_id": null,
@@ -271,10 +271,10 @@
       "aliases": [
         "COLORADOPXLBAR16"
       ],
-      "firmware_version": "V1.260709",
-      "released_at": "2026-09-10T13:23:16Z",
-      "release_notes": "Improved voltage fluctuations to increase fixture stability and reliability. Please update all units as soon as possible.",
-      "firmware_url": "https://github.com/Chauvet-Pro/COLORADOPXLBAR16/raw/V1.260709/Firmware/V1.260709.zip"
+      "firmware_version": "V1.251107",
+      "released_at": "2026-12-02T15:55:51Z",
+      "release_notes": "Changed master IC chip in fixtures with new software. Please note: this version of software can ONLY be loaded by UPLOAD 08 and NOT by USB. USB method is still in development.",
+      "firmware_url": "https://github.com/Chauvet-Pro/COLORADOPXLBAR16/raw/V1.251107/Firmware/V1.251107.zip"
     },
     "COLORado PXL Bar 8": {
       "unrival_id": null,
@@ -766,10 +766,10 @@
       "aliases": [
         "MAVERICKFORCE3PROFILE"
       ],
-      "firmware_version": "V1.250225",
-      "released_at": "2025-03-05T21:07:49Z",
-      "release_notes": "Fix the bug that had shutter blades 1&2 travel differently than shutter 3&4\ufeff.",
-      "firmware_url": "https://github.com/Chauvet-Pro/MAVERICKFORCE3PROFILE/raw/V1.250225/firmware/A46D1X-FORCE3PROFILE-V1-250225-250303-1.zip"
+      "firmware_version": "V1.260318",
+      "released_at": "2026-12-02T15:47:50Z",
+      "release_notes": "Changed master IC chip in fixtures with new software.  Please note: this version of software can ONLY be loaded by UPLOAD 08 and NOT by USB.  USB method is still in development.",
+      "firmware_url": "https://github.com/Chauvet-Pro/MAVERICKFORCE3PROFILE/raw/V1.260318/firmware/V1-260318.zip"
     },
     "Maverick Force S Profile": {
       "unrival_id": null,
