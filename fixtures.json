@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "fixtures": {
     "Amhaze Stadium 2X IP": {
       "unrival_id": null,
@@ -1745,10 +1745,10 @@
       "aliases": [
         "OVATIONREVEE3"
       ],
-      "firmware_version": "V1.3.03",
-      "released_at": "2026-08-21T16:12:24Z",
-      "release_notes": "Improved low-end dimming performance",
-      "firmware_url": "https://github.com/Chauvet-Pro/OVATIONREVEE3/raw/V1.3.03/firmware/V1.3.03.zip"
+      "firmware_version": "V1.3.06",
+      "released_at": "2026-12-04T14:50:01Z",
+      "release_notes": "- Delayed the SPI command timing to make it compatible with the display.\r\n- Added 1 min timeout for Focus Mode.\r\n- The fan mode will only switch after pressing the \"Enter\" button.",
+      "firmware_url": "https://github.com/Chauvet-Pro/OVATIONREVEE3/raw/V1.3.06/firmware/V1.3.06.zip"
     },
     "Ovation R\u00eave E-3 IP": {
       "unrival_id": null,
@@ -2277,6 +2277,17 @@
       "released_at": "2025-10-17T18:49:54Z",
       "release_notes": "1. Increased the ArtNet universe range to: 0 - 32767, and the sACN universe range to: 1 - 32000.\r\n2. Removed the Starting Address from the Ethernet Settings.\r\n3. Fixed the issue that when connecting to sACN, erroneous message appears: fixture is Leaving group, re-subscribe.\r\n4. Changed the message to \u201cmax of 8 pods per drive exceeded\u201d when more than 8 pods are detected.\r\n5. Added message of \"max of 7 pods per port exceeded \" when one port detects over 7 pods.\r\n6. Fixed DMX addressing bug, UID, and hours reset caused by network upgrade failure.\r\n7. In the router, client list and fixture name will be displayed instead of fixture MAC Address.",
       "firmware_url": "https://github.com/Chauvet-Pro/STRIKEARRAY1/raw/V1.0.5/Firmware/V1.0.4.zip"
+    },
+    "STRIKE Array 1C": {
+      "unrival_id": null,
+      "family": "STRIKE",
+      "aliases": [
+        "STRIKEARRAY1C"
+      ],
+      "firmware_version": "V.1.0.5.2",
+      "released_at": "2026-12-03T15:42:10Z",
+      "release_notes": "Latest Release Version \u00a0 - (Please make sure all pods are connected when updating)",
+      "firmware_url": "https://github.com/Chauvet-Pro/STRIKEARRAY1C/raw/V.1.0.5.2/Firmware/V1.0.5.2.zip"
     },
     "STRIKE Array 2": {
       "unrival_id": null,
