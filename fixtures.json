@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "fixtures": {
     "Amhaze Stadium 2X IP": {
       "unrival_id": null,
@@ -403,10 +403,10 @@
       "aliases": [
         "COLORADOSOLOPODE"
       ],
-      "firmware_version": "V1.260330",
-      "released_at": "2026-04-02T15:22:06Z",
-      "release_notes": "Initial release software",
-      "firmware_url": "https://github.com/Chauvet-Pro/COLORADOSOLOPODE/raw/V1.260330/Firmware/V1.260330.zip"
+      "firmware_version": "V1.00.006",
+      "released_at": "2026-12-08T16:12:07Z",
+      "release_notes": "Fixed the RDM model ID issue (showing a number).",
+      "firmware_url": "https://github.com/Chauvet-Pro/COLORADOSOLOPODE/raw/V1.00.006/Firmware/V1.00.006.zip"
     },
     "COLORDASHACCENT3": {
       "unrival_id": null,
