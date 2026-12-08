@@ -21,6 +21,14 @@ Getting a fixture working with the UNRIVAL app is a two-step process:
 | [COLORado Solo Bar 6](https://github.com/Chauvet-Pro/COLORADOSOLOBAR6)   | [V1.1.6](https://github.com/Chauvet-Pro/COLORADOSOLOBAR6/raw/V1.1.6/Firmware/V1.1.6.zip)            |
 | [COLORado Solo Pod E](https://github.com/Chauvet-Pro/COLORADOSOLOPODE) | Coming soon! |
 | [Maverick Storm 1 Flex](https://github.com/Chauvet-Pro/MAVERICKSTORM1FLEX) | [V1.260609](https://github.com/Chauvet-Pro/MAVERICKSTORM1FLEX/raw/V1.260609/firmware/V1.260609.zip) |
+| Ovation Rêve 3 Profile | Coming soon! |
+| Ovation Rêve 3 Wash Fresnel | Coming soon! |
+| Ovation Rêve 3 Wash PC | Coming soon! |
+| [WELL Batten 14](https://github.com/Chauvet-Pro/WELLBATTEN14) | Coming soon! |
+| [WELL Fit X](https://github.com/Chauvet-Pro/WELLFITX) | Coming soon! |
+| [WELL Panel X](https://github.com/Chauvet-Pro/WELLPANELX) | Coming soon! |
+| [WELL Pod 2](https://github.com/Chauvet-Pro/WELLPOD2) | Coming soon! |
+| [WELL Pod 3](https://github.com/Chauvet-Pro/WELLPOD3) | Coming soon! |
 
 ## Fixtures That Need Firmware Updates and Bluetooth Module Firmware
 
