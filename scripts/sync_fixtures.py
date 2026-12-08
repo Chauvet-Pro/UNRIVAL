@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -57,7 +58,8 @@ FAMILIES = ["COLORado", "COLORdash", "Maverick", "Ovation", "Rogue", "STRIKE", "
 
 
 def norm(s):
-    return "".join(c for c in s.upper() if c.isalnum())
+    s = unicodedata.normalize("NFKD", s)  # Rêve -> Reve
+    return "".join(c for c in s.upper() if c.isascii() and c.isalnum())
 
 
 def family_of(*names):
@@ -184,6 +186,7 @@ def refresh_readme(text, fixtures):
 def selftest():
     assert pick_latest(["V1.250813.zip", "V1.260609.zip", "README.md"]) == "V1.260609.zip"
     assert pick_latest(["README.md"]) is None
+    assert norm("Ovation Rêve H1") == norm("Ovation Reve H1")
     # A release whose zip uses the other naming scheme sorts below the plain names.
     mixed = ["V1.00.003-260724-2.zip", "V1.260210.zip", "V1.260319.zip"]
     assert pick_latest(mixed, "V1.260724") == "V1.00.003-260724-2.zip"

@@ -25,6 +25,11 @@ Getting a fixture working with the UNRIVAL app is a two-step process:
 | Ovation Rêve 3 Profile | Coming soon! |
 | Ovation Rêve 3 Wash Fresnel | Coming soon! |
 | Ovation Rêve 3 Wash PC | Coming soon! |
+| [Ovation Rêve E2](https://github.com/Chauvet-Pro/OVATIONREVEE2) | [V1.00.047](https://github.com/Chauvet-Pro/OVATIONREVEE2/raw/V1.00.047/Firmware/V1.00.047.zip) |
+| [Ovation Rêve F2](https://github.com/Chauvet-Pro/OVATIONREVEF2) | [V1.00.016](https://github.com/Chauvet-Pro/OVATIONREVEF2/raw/V1.00.016/Firmware/V1.00.016.zip) |
+| [Ovation Rêve H1](https://github.com/Chauvet-Pro/OVATIONREVEH1) | [V1.00.019](https://github.com/Chauvet-Pro/OVATIONREVEH1/raw/V1.00.019/Firmware/V1.00.019.zip) |
+| [Ovation Rêve H2](https://github.com/Chauvet-Pro/OVATIONREVEH2) | [V1.00.018](https://github.com/Chauvet-Pro/OVATIONREVEH2/raw/V1.00.018/Firmware/V1.00.018.zip) |
+| [Ovation Rêve P2 IP](https://github.com/Chauvet-Pro/OVATIONREVEP2IP) | [V1.00.016](https://github.com/Chauvet-Pro/OVATIONREVEP2IP/raw/V1.00.016/Firmware/V1.00.016.zip) |
 | [WELL Batten 14](https://github.com/Chauvet-Pro/WELLBATTEN14) | Coming soon! |
 | [WELL Fit X](https://github.com/Chauvet-Pro/WELLFITX) | Coming soon! |
 | [WELL Panel X](https://github.com/Chauvet-Pro/WELLPANELX) | Coming soon! |
