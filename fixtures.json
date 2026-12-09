@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "fixtures": {
     "Amhaze Stadium 2X IP": {
       "unrival_id": null,
@@ -2548,10 +2548,10 @@
       "aliases": [
         "WELLPOD3"
       ],
-      "firmware_version": "V1.1",
-      "released_at": "2026-03-10T15:08:58Z",
-      "release_notes": "Fixes minor RDM issues.\r\nImproves battery runtime to align with all runtime presets.",
-      "firmware_url": "https://github.com/Chauvet-Pro/WELLPOD3/raw/V1.1/firmware/V1.1.zip"
+      "firmware_version": "V1.00.003",
+      "released_at": "2026-12-09T21:28:54Z",
+      "release_notes": "- Activates NFC functions and updates display to new Chauvet standards",
+      "firmware_url": "https://github.com/Chauvet-Pro/WELLPOD3/raw/V1.00.003/firmware/V1.00.003.zip"
     },
     "WELLSTX180X6": {
       "unrival_id": null,
