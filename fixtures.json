@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "fixtures": {
     "Amhaze Stadium 2X IP": {
       "unrival_id": null,
@@ -2460,10 +2460,10 @@
       "aliases": [
         "WELLBATTEN14"
       ],
-      "firmware_version": "V1.0.4",
-      "released_at": "2025-06-03T15:05:07Z",
-      "release_notes": "Fixes the preset color issue with the RF remote",
-      "firmware_url": "https://github.com/Chauvet-Pro/WELLBATTEN14/raw/V1.0.4/firmware/V1.0.4.zip"
+      "firmware_version": "V1.00.003",
+      "released_at": "2026-12-09T20:57:25Z",
+      "release_notes": "Activates NFC functions and updates display to new Chauvet standards",
+      "firmware_url": "https://github.com/Chauvet-Pro/WELLBATTEN14/raw/V1.00.003/firmware/V1.00.003.zip"
     },
     "WELL Fit X": {
       "unrival_id": null,
