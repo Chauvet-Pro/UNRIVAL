@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "fixtures": {
     "Amhaze Stadium 2X IP": {
       "unrival_id": null,
@@ -2471,10 +2471,10 @@
       "aliases": [
         "WELLFITX"
       ],
-      "firmware_version": "V1.0.6",
-      "released_at": "2026-04-28T22:08:38Z",
-      "release_notes": "20% Improvement on output across all battery modes",
-      "firmware_url": "https://github.com/Chauvet-Pro/WELLFITX/raw/V1.0.6/firmware/V1.0.6.zip"
+      "firmware_version": "V1.00.002",
+      "released_at": "2026-12-09T20:04:18Z",
+      "release_notes": "Activates NFC functions, updates display to new Chauvet standards",
+      "firmware_url": "https://github.com/Chauvet-Pro/WELLFITX/raw/V1.00.002/firmware/V1.00.002.zip"
     },
     "WELLFITX6": {
       "unrival_id": null,
