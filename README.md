@@ -30,11 +30,11 @@ Getting a fixture working with the UNRIVAL app is a two-step process:
 | [Ovation Rêve H1](https://github.com/Chauvet-Pro/OVATIONREVEH1) | [V1.00.019](https://github.com/Chauvet-Pro/OVATIONREVEH1/raw/V1.00.019/Firmware/V1.00.019.zip) |
 | [Ovation Rêve H2](https://github.com/Chauvet-Pro/OVATIONREVEH2) | [V1.00.018](https://github.com/Chauvet-Pro/OVATIONREVEH2/raw/V1.00.018/Firmware/V1.00.018.zip) |
 | [Ovation Rêve P2 IP](https://github.com/Chauvet-Pro/OVATIONREVEP2IP) | [V1.00.016](https://github.com/Chauvet-Pro/OVATIONREVEP2IP/raw/V1.00.016/Firmware/V1.00.016.zip) |
-| [WELL Batten 14](https://github.com/Chauvet-Pro/WELLBATTEN14) | Coming soon! |
-| [WELL Fit X](https://github.com/Chauvet-Pro/WELLFITX) | Coming soon! |
+| [WELL Batten 14](https://github.com/Chauvet-Pro/WELLBATTEN14) | [V1.00.003](https://github.com/Chauvet-Pro/WELLBATTEN14/raw/V1.00.003/firmware/V1.00.003.zip) |
+| [WELL Fit X](https://github.com/Chauvet-Pro/WELLFITX) | [V1.00.002](https://github.com/Chauvet-Pro/WELLFITX/raw/V1.00.002/firmware/V1.00.002.zip) |
 | [WELL Panel X](https://github.com/Chauvet-Pro/WELLPANELX) | Coming soon! |
-| [WELL Pod 2](https://github.com/Chauvet-Pro/WELLPOD2) | Coming soon! |
-| [WELL Pod 3](https://github.com/Chauvet-Pro/WELLPOD3) | Coming soon! |
+| [WELL Pod 2](https://github.com/Chauvet-Pro/WELLPOD2) | [V1.00.005](https://github.com/Chauvet-Pro/WELLPOD2/raw/V1.00.005/firmware/V1.00.005.zip) |
+| [WELL Pod 3](https://github.com/Chauvet-Pro/WELLPOD3) | [V1.00.003](https://github.com/Chauvet-Pro/WELLPOD3/raw/V1.00.003/firmware/V1.00.003.zip) |
 
 ## Fixtures That Need Firmware Updates and Bluetooth Module Firmware
 
