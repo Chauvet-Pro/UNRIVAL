@@ -16,7 +16,7 @@ The screenshots are from Android, app version 2.1.95. iPhone works the same way.
 
 1. On the **Home** tab, tap **Scan a Fixture**.
 2. A **Ready to Scan** sheet opens. Hold the back of the phone flat on the fixture's NFC tag until the sheet closes by itself.
-3. A new tag shows **Invalid Tag**. Tap **Initialize Tag**.
+3. A new tag shows **Invalid Tag**. Tap **Initialize Tag**. Only fixtures listed in **Explore Fixtures** can be initialized. **Supported fixtures and firmware** opens the list of fixtures and the firmware each one needs.
 
 <img src="Assets/commissioning-guide/home.png" alt="Home screen with Scan a Fixture" width="240"> <img src="Assets/commissioning-guide/ready.png" alt="Ready to Scan sheet" width="240">
 
