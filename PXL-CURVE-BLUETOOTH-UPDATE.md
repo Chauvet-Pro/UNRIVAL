@@ -14,7 +14,7 @@ Install the firmware from the README table, following the procedure in the fixtu
 
 2. Tap **Start Bluetooth Hardware Upgrade**.
 
-<img src="Assets/pxl-curve-guide/curve-start.png" alt="Start Bluetooth Hardware Upgrade button" width="300">
+<img src="Assets/pxl-curve-guide/curve-start.png" alt="Curve 1 wizard: update to firmware V1.00.011, then Start Bluetooth Hardware Upgrade" width="300">
 
 3. Tap **Download File to Phone** and save the file. If you already saved it for another fixture, tap **Skip (Already Downloaded)**.
 
