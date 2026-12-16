@@ -24,6 +24,8 @@ The screenshots are from Android, app version 2.1.95. iPhone works the same way.
 
 If the fixture's settings open instead, the tag is already initialized and you're done. Don't initialize it again.
 
+If **Ready to Scan** never finds the tag, or Step 1 keeps failing later on, reset the tag with [Danger Zone](#danger-zone-resetting-a-tag) first.
+
 ## 2. Open the setup wizard and enter the serial number
 
 1. After tapping **Initialize Tag**, hold the phone on the tag again. **Let's Setup Your Tag** opens.
@@ -64,4 +66,21 @@ Tap **Scan a Fixture** again and hold the phone on the tag. The fixture's settin
 | The camera doesn't open | The barcode scanner needs camera permission. Allow it in the phone's settings, or use **Manual Entry**. |
 | Step 5 fails | Make sure the fixture is powered on and fully booted, then try again. |
 | A yellow firmware note appears | The fixture needs NFC firmware. Update it using the [README](README.md) tables. |
-| Step 1 keeps failing | Contact support from the app: **More** > **Help** > **Contact Us**. |
+| Step 1 keeps failing, or Ready to Scan never finds the tag | The tag isn't in the CHAUVET format or its data is corrupted. Reset it with [Danger Zone](#danger-zone-resetting-a-tag), then start again from Scan a Fixture. |
+
+## Danger Zone: resetting a tag
+
+Use this when a tag can't be initialized: a scan never reads it, or Step 1 keeps failing. That means the tag isn't in the CHAUVET format or its data is corrupted. Danger Zone wipes the tag so you can initialize it from Step 1. It's available to everyone, with no Developer Mode or passcode needed.
+
+1. Go to **More** > **Settings**, scroll to the bottom and tap **Danger Zone**.
+2. Tap **Continue** on the warning.
+3. Tap **Deprepare Tag**, then **Continue**. Hold the phone on the tag until it finishes. The **Log** box shows the result.
+4. Tap **Clear Tag**, then **Clear**. Hold the phone on the tag until it finishes.
+5. Go back to **Home**, tap **Scan a Fixture**, then **Initialize Tag**, and run the five steps again.
+
+<img src="Assets/commissioning-guide/settings.png" alt="Settings, Danger Zone at the bottom" width="360"> <img src="Assets/commissioning-guide/dz-warn.png" alt="Danger Zone warning" width="360"> <img src="Assets/commissioning-guide/dz-tools.png" alt="Danger Zone tools: Deprepare Tag and Clear Tag" width="360">
+
+<img src="Assets/commissioning-guide/dz-deprep.png" alt="Deprepare Tag confirmation" width="360"> <img src="Assets/commissioning-guide/dz-clear.png" alt="Clear Tag confirmation" width="360">
+
+> [!WARNING]
+> Danger Zone erases everything on the tag. Only use it on a tag that can't be initialized normally.
