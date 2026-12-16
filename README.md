@@ -16,7 +16,7 @@ Getting a fixture working with the UNRIVAL app is a two-step process:
 
 | Fixture               | Firmware                                                                                            |
 | --------------------- | --------------------------------------------------------------------------------------------------- |
-| Color STRIKE V | Coming soon! |
+| [Color STRIKE V](https://github.com/Chauvet-Pro/STRIKEV) | Coming soon! |
 | [COLORado 3 Quad Zoom](https://github.com/Chauvet-Pro/COLORADO3QZL) | Coming soon! |
 | [COLORado Solo Bar 1](https://github.com/Chauvet-Pro/COLORADOSOLOBAR1)   | [V1.1.6](https://github.com/Chauvet-Pro/COLORADOSOLOBAR1/raw/V1.1.6/Firmware/V1.1.6.zip)            |
 | [COLORado Solo Bar 4](https://github.com/Chauvet-Pro/COLORADOSOLOBAR4)   | [V1.1.6](https://github.com/Chauvet-Pro/COLORADOSOLOBAR4/raw/V1.1.6/Firmware/V1.1.6.zip)            |
