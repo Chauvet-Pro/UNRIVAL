@@ -8,15 +8,25 @@ Install the firmware from the README table, following the procedure in the fixtu
 
 **2. Download the Bluetooth module firmware to your phone**
 
-1. In the app, go to **Help** > **NFC Compatibility Help** and pick your fixture.
+1. In the app, go to **More** > **Help** > **NFC Compatibility Help** and pick your fixture.
+
+<img src="Assets/pxl-curve-guide/nfc-help.png" alt="NFC Compatibility Help screen listing COLORado PXL Curve 1 and Curve 5" width="300">
+
 2. Tap **Start Bluetooth Hardware Upgrade**.
+
+<img src="Assets/pxl-curve-guide/curve-start.png" alt="Start Bluetooth Hardware Upgrade button" width="300">
+
 3. Tap **Download File to Phone** and save the file. If you already saved it for another fixture, tap **Skip (Already Downloaded)**.
+
+<img src="Assets/pxl-curve-guide/download.png" alt="Step 1: Download Firmware File screen" width="300">
 
 **3. Connect your phone to the fixture's WiFi hotspot**
 
 1. Power on only **one** fixture. With several on, the app can't tell which one it is upgrading.
 2. On the fixture, open the **Service** menu and select **Activate Hotspot**.
 3. In the app, tap **Connect to HF-LPT270**, or join the **HF-LPT270** network in your phone's WiFi settings and tap **Check WiFi Connection**.
+
+<img src="Assets/pxl-curve-guide/wifi.png" alt="Step 2: Check WiFi Connection screen" width="300">
 
 **4. Upload the Bluetooth module firmware**
 
