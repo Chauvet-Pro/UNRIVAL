@@ -28,7 +28,7 @@ Getting a fixture working with the UNRIVAL app is a two-step process:
 | [Maverick Force X Spot](https://github.com/Chauvet-Pro/MAVERICKFORCEXSPOT) | Coming soon! |
 | [Maverick Storm 1 Flex](https://github.com/Chauvet-Pro/MAVERICKSTORM1FLEX) | [V1.260609](https://github.com/Chauvet-Pro/MAVERICKSTORM1FLEX/raw/V1.260609/firmware/V1.260609.zip) |
 | [Maverick Storm 3 Profile](https://github.com/Chauvet-Pro/MAVERICKSTORM3PROFILE) | Coming soon! |
-| Maverick Storm 4 LT | Coming soon! |
+| [Maverick Storm 4 LT](https://github.com/Chauvet-Pro/MAVERICKSTORMLT) | Coming soon! |
 | Ovation Rêve 3 Profile | Coming soon! |
 | Ovation Rêve 3 Wash Fresnel | Coming soon! |
 | Ovation Rêve 3 Wash PC | Coming soon! |
