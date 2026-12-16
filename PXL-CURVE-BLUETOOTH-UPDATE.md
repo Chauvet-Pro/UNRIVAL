@@ -43,4 +43,4 @@ If it reads anything else, the upgrade failed. Tap **Restart Upgrade** in the ap
 
 **6. Initialize the tag**
 
-In the app, use **Scan a Fixture** to scan the tag. You will see **Invalid Tag**. Tap **Initialize Tag** and follow the on-screen instructions.
+In the app, use **Scan a Fixture** to scan the tag. You will see **Invalid Tag**. Tap **Initialize Tag** and follow the [tag setup guide](COMMISSIONING-GUIDE.md).

@@ -7,7 +7,7 @@ The fixtures listed below must have their firmware updated before they will work
 Getting a fixture working with the UNRIVAL app is a two-step process:
 
 1. **Update the firmware.** Update the fixture to the relevant firmware listed in the tables below.
-2. **Scan and initialize the tag.** In the app, use **"Scan a Fixture"** to scan the tag. You will see **"Invalid Tag"**. Tap **"Initialize Tag"** and follow the on-screen instructions.
+2. **Scan and initialize the tag.** In the app, use **"Scan a Fixture"** to scan the tag. You will see **"Invalid Tag"**. Tap **"Initialize Tag"** and follow the on-screen instructions. See the [step-by-step guide](COMMISSIONING-GUIDE.md).
 
 > [!NOTE]
 > Follow your fixture's user manual for the correct firmware installation procedure.
