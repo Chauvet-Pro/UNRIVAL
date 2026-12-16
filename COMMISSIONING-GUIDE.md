@@ -45,9 +45,9 @@ If **Ready to Scan** never finds the tag, or Step 1 keeps failing later on, rese
 1. Tap the next blue step and hold the phone on the tag until it turns green. Do **Step 2: Create Tag**, **Step 3: Initialize Tag** and **Step 4: Save Serial Number** this way, with the fixture off.
 2. Before Step 5, **power the fixture on** and let it finish booting.
 3. Tap **Step 5: Set Time**, tap **Continue**, and hold the phone on the tag.
-4. When all five steps are green, tap **×** to close the wizard.
+4. When Step 5 finishes, the wizard closes by itself. The tag is set up.
 
-<img src="Assets/commissioning-guide/step1-done.png" alt="Step 1 done, Step 2 next" width="240"> <img src="Assets/commissioning-guide/step4-done.png" alt="Steps 1 to 4 done, Step 5 next" width="240"> <img src="Assets/commissioning-guide/done.png" alt="All five steps done" width="240">
+<img src="Assets/commissioning-guide/step1-done.png" alt="Step 1 done, Step 2 next" width="240"> <img src="Assets/commissioning-guide/step4-done.png" alt="Steps 1 to 4 done, Step 5 next" width="240">
 
 <img src="Assets/commissioning-guide/step5.png" alt="Step 5: Set Time, the fixture should be powered on" width="400">
 
